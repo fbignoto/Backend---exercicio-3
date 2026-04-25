@@ -13,7 +13,13 @@ public interface TanqueRepository extends JpaRepository<Tanque, Integer> {
 
     List<Tanque> findByAtivoTrue();
 
+    List<Tanque> findByAtivoFalse();
+
     List<Tanque> findByTipoAgua(ETipoAgua tipoAgua);
 
     List<Tanque> findByCapacidadeLitrosGreaterThanEqual(double litros);
+
+    List<Tanque> findByCapacidadeLitrosLessThanEqual(double litros);
+
+    List<Tanque> findByLocalizacaoContainingIgnoreCase(String localizacao);
 }
